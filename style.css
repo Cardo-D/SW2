@@ -1,0 +1,44 @@
+body {
+    min-height: 100vh;
+    background-image: url("https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/affba656-d015-4b96-a8ba-3ef5bbbc2c39/OBMC+MONTESSORI+GH+-+AY+2026+FA.jpg");
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: scroll;
+}
+
+.nav-logo {
+    width: 32px;
+    height: 32px;
+    object-fit: cover;
+}
+
+.page-heading {
+    margin-bottom: 18px;
+    color: #fff;
+    text-align: center;
+    text-shadow: 0 1px 5px rgba(0, 0, 0, 0.3);
+}
+
+.heading-logo {
+    width: 56px;
+    height: 56px;
+    flex: 0 0 auto;
+    object-fit: cover;
+}
+
+
+.enrollment-form {
+    padding: 18px;
+    border-radius: 5px;
+    background: rgba(255, 255, 255, 0.737);
+}
+
+
+
+
+
+
+
+
+
